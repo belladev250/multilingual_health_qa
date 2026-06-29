@@ -19,7 +19,6 @@ __pycache__/
 .DS_Store
 
 # IDEs and editors
-.vscode/
 .idea/
 *.suo
 *.ntvs*
@@ -44,3 +43,5 @@ checkpoints/
 *.pt
 *.bin
 *.h5
+config.bat
+node_modules
